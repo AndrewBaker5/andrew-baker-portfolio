@@ -287,6 +287,53 @@
     margin-bottom:0.6rem;
   }
 
+  /* Video reels */
+  .reels{
+    display:grid;
+    grid-template-columns:repeat(auto-fill, minmax(200px, 1fr));
+    gap:1rem;
+    margin-top:0.4rem;
+  }
+  .reels.single{grid-template-columns:minmax(200px, 240px);}
+  .reel{
+    margin:0;
+    background:var(--surface);
+    border:1px solid var(--border);
+    border-radius:6px;
+    overflow:hidden;
+    transition:border-color .15s ease;
+  }
+  .reel:hover{border-color:var(--amber);}
+  .reel video{
+    display:block;
+    width:100%;
+    aspect-ratio:9/16;
+    object-fit:cover;
+    background:#000;
+  }
+  .reel figcaption{
+    padding:0.7rem 0.85rem 0.8rem;
+    display:flex;
+    flex-direction:column;
+    gap:0.2rem;
+  }
+  .reel-title{font-size:0.9rem; color:var(--text); line-height:1.35;}
+  .reel-meta{font-size:0.72rem; color:var(--text-muted);}
+  .reel-tags{display:flex; flex-wrap:wrap; gap:0.35rem; margin-top:0.35rem;}
+  .reel-tags span{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.66rem;
+    color:var(--teal);
+    border:1px solid var(--border);
+    border-radius:3px;
+    padding:0.05rem 0.4rem;
+  }
+  .print-only{display:none;}
+  @media print{
+    .print-only{display:block;}
+    .reel{break-inside:avoid;}
+  }
+
   /* Skills */
   .skill-grid{
     display:flex;
@@ -402,11 +449,12 @@
       <a href="#hero" data-target="hero"><span class="tc mono">00:00</span><span class="label">Intro</span></a>
       <a href="#hoopscat" data-target="hoopscat"><span class="tc mono">00:24</span><span class="label">HoopsCat</span></a>
       <a href="#sushiiivgc" data-target="sushiiivgc"><span class="tc mono">00:58</span><span class="label">SushiiiVGC</span></a>
-      <a href="#freelance" data-target="freelance"><span class="tc mono">01:20</span><span class="label">Freelance</span></a>
-      <a href="#skills" data-target="skills"><span class="tc mono">01:44</span><span class="label">Skills</span></a>
-      <a href="#contact" data-target="contact"><span class="tc mono">02:00</span><span class="label">Contact</span></a>
+      <a href="#originals" data-target="originals"><span class="tc mono">01:20</span><span class="label">Originals</span></a>
+      <a href="#freelance" data-target="freelance"><span class="tc mono">01:46</span><span class="label">Freelance</span></a>
+      <a href="#skills" data-target="skills"><span class="tc mono">02:18</span><span class="label">Skills</span></a>
+      <a href="#contact" data-target="contact"><span class="tc mono">02:34</span><span class="label">Contact</span></a>
     </nav>
-    <div class="rail-foot mono">REEL · 02:14</div>
+    <div class="rail-foot mono">REEL · 02:48</div>
   </aside>
 
   <main>
@@ -420,7 +468,7 @@
           <div class="hero-role">Short-Form Video Editor</div>
         </div>
       </div>
-      <p class="hero-tagline">Short-form editor turning raw footage into viral clips — proven in sports and gaming.</p>
+      <p class="hero-tagline">Short-form editor turning raw footage into viral clips — proven in sports, gaming, and e-commerce.</p>
       <div class="counter">
         <div class="counter-item">
           <div class="num mono">200M+</div>
@@ -514,13 +562,56 @@
       </div>
     </section>
 
-    <section id="freelance">
+    <section id="originals">
       <div class="chapter">
         <span class="tc mono">01:20</span>
+        <h2>HoopsCat Originals</h2>
+        <div class="chapter-rule"></div>
+      </div>
+      <p class="lede">Original content beyond clipping — booking and hosting guest interviews, on-camera NBA commentary, and custom motion graphics built with AI-assisted design.</p>
+      <p class="lede print-only mono" style="font-size:0.75rem;margin-top:-1rem;">▶ Watch these clips at andrewbaker5.github.io/andrew-baker-portfolio</p>
+      <div class="reels">
+        <figure class="reel">
+          <video controls playsinline preload="none" poster="videos/marco-nunez-kobe-cold-tub.jpg" src="videos/marco-nunez-kobe-cold-tub.mp4"></video>
+          <figcaption>
+            <span class="reel-title">Interview with former LA Lakers athletic trainer Marco Nunez — Kobe's cold-tub routine</span>
+            <span class="reel-meta mono">Short-form cut from a 1-hour YouTube interview</span>
+            <div class="reel-tags"><span>Booked &amp; hosted</span><span>Long-form → short</span><span>B-roll</span></div>
+          </figcaption>
+        </figure>
+        <figure class="reel">
+          <video controls playsinline preload="none" poster="videos/steph-curry-commentary.jpg" src="videos/steph-curry-commentary.mp4"></video>
+          <figcaption>
+            <span class="reel-title">On-camera commentary — why Steph Curry is still the NBA's most dangerous shooter</span>
+            <span class="reel-meta mono">Scripted, hosted &amp; edited</span>
+            <div class="reel-tags"><span>On camera</span><span>Data graphics</span><span>AI-assisted</span></div>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="freelance">
+      <div class="chapter">
+        <span class="tc mono">01:46</span>
         <h2>Freelance</h2>
         <div class="chapter-rule"></div>
       </div>
-      <p class="lede">Editing and content-strategy work outside of HoopsCat — basketball highlight clips for podcast networks, plus growth support for independent creators.</p>
+      <p class="lede">Editing and content-strategy work outside of HoopsCat — talking-head clips and ad creative for an e-commerce educator, basketball highlight clips for podcast networks, and growth support for independent creators.</p>
+
+      <div class="client">
+        <div class="client-name">Sahla Cook <span class="mono" style="font-size:0.75rem;color:var(--text-muted);font-weight:400;">· Oct 2026</span></div>
+        <div class="role-only">E-commerce educator (beauty &amp; fashion) — turned ~2 hours of raw talking-head footage into 27 short-form clips with hooks, captions, and music, plus 3 ad creatives for her online course.</div>
+        <div class="reels single">
+          <figure class="reel">
+            <video controls playsinline preload="none" poster="videos/sahla-course-ad.jpg" src="videos/sahla-course-ad.mp4"></video>
+            <figcaption>
+              <span class="reel-title">Online-course ad</span>
+              <span class="reel-meta mono">Paid ad creative · Instagram</span>
+              <div class="reel-tags"><span>Ad creative</span><span>Hooks</span><span>Captions</span></div>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
 
       <div class="client">
         <div class="client-name">NotYourAverage_NBA</div>
@@ -554,7 +645,7 @@
 
     <section id="skills">
       <div class="chapter">
-        <span class="tc mono">01:44</span>
+        <span class="tc mono">02:18</span>
         <h2>Skills</h2>
         <div class="chapter-rule"></div>
       </div>
@@ -573,7 +664,9 @@
           <ul>
             <li>Scriptwriting</li>
             <li>Voiceover</li>
-            <li>Graphic design</li>
+            <li>Graphic design &amp; data-driven motion graphics</li>
+            <li>On-camera hosting &amp; guest interviews</li>
+            <li>Paid ad creative</li>
             <li>Brand-sponsorship placement</li>
           </ul>
         </div>
@@ -583,6 +676,7 @@
             <li>CapCut<span class="tier">daily driver, advanced</span></li>
             <li>Premiere Pro<span class="tier">working knowledge</span></li>
             <li>DaVinci Resolve<span class="tier">working knowledge</span></li>
+            <li>Claude &amp; ChatGPT<span class="tier">AI-assisted thumbnails, graphics &amp; animation</span></li>
           </ul>
         </div>
         <div class="skill-group">
@@ -598,7 +692,7 @@
 
     <section id="contact">
       <div class="chapter">
-        <span class="tc mono">02:00</span>
+        <span class="tc mono">02:34</span>
         <h2>Contact</h2>
         <div class="chapter-rule"></div>
       </div>
@@ -616,7 +710,7 @@
           <span>beacons.ai/hoopscat — HoopsCat links &amp; socials</span>
         </a>
       </div>
-      <p class="contact-note">END OF REEL — 02:14</p>
+      <p class="contact-note">END OF REEL — 02:48</p>
     </section>
 
   </main>
