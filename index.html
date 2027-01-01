@@ -328,6 +328,27 @@
     border-radius:3px;
     padding:0.05rem 0.4rem;
   }
+  .reel-link{display:block; position:relative; text-decoration:none;}
+  .reel-link img{display:block; width:100%; aspect-ratio:9/16; object-fit:cover; background:#000;}
+  .reel-link .play{
+    position:absolute; left:0.6rem; bottom:0.6rem;
+    background:rgba(20,23,27,0.85);
+    color:var(--text);
+    font-size:0.72rem;
+    padding:0.25rem 0.55rem;
+    border-radius:4px;
+  }
+  .reel-link:focus-visible{outline:2px solid var(--amber); outline-offset:-2px;}
+
+  /* Instagram collabs */
+  .collab{
+    display:flex; flex-direction:column; gap:0.25rem;
+    border-left:2px solid var(--amber);
+    padding:0.1rem 0 0.1rem 1rem;
+    margin-bottom:1.3rem;
+    font-size:0.95rem;
+  }
+  .collab .clabel{color:var(--amber); font-size:0.75rem;}
   .print-only{display:none;}
   @media print{
     .print-only{display:block;}
@@ -483,7 +504,7 @@
           <div class="lbl">Networks edited for</div>
         </div>
       </div>
-      <p class="counter-footnote mono">Featured clips below total 68M+ views combined.</p>
+      <p class="counter-footnote mono">Featured clips below total 70M+ views combined.</p>
     </section>
 
     <section id="hoopscat">
@@ -493,6 +514,10 @@
         <div class="chapter-rule"></div>
       </div>
       <p class="role-line">Founder &amp; lead editor — basketball podcast-clip page, grown into a full-time LLC.</p>
+      <div class="collab">
+        <span class="clabel mono">INSTAGRAM COLLABS</span>
+        <span>HoopsCat clips featured in collaborative posts on Shaquille O'Neal, Byron Scott, and Patrick Beverley's Instagram pages.</span>
+      </div>
       <div class="clips">
         <a class="clip" href="https://youtube.com/shorts/-r37JRGwneY?is=qzCZDpdt0i1o8L8l" target="_blank" rel="noopener">
           <span class="dot yt"></span>
@@ -500,17 +525,17 @@
           <span class="watch">watch clip</span>
           <span class="views mono">44M views</span>
         </a>
+        <a class="clip" href="https://youtube.com/shorts/sAURElv36wQ?is=VdtCktOBEHyy8BOC" target="_blank" rel="noopener">
+          <span class="dot yt"></span>
+          <span class="platform">YouTube Shorts</span>
+          <span class="watch">watch clip</span>
+          <span class="views mono">6.1M views</span>
+        </a>
         <a class="clip" href="https://www.tiktok.com/t/ZTU56Y5mA/" target="_blank" rel="noopener">
           <span class="dot tt"></span>
           <span class="platform">TikTok</span>
           <span class="watch">watch clip</span>
           <span class="views mono">4.5M views</span>
-        </a>
-        <a class="clip" href="https://youtube.com/shorts/sAURElv36wQ?is=VdtCktOBEHyy8BOC" target="_blank" rel="noopener">
-          <span class="dot yt"></span>
-          <span class="platform">YouTube Shorts</span>
-          <span class="watch">watch clip</span>
-          <span class="views mono">4.4M views</span>
         </a>
         <a class="clip" href="https://www.tiktok.com/t/ZTU5jwpq4/" target="_blank" rel="noopener">
           <span class="dot tt"></span>
@@ -539,25 +564,25 @@
           <span class="dot tt"></span>
           <span class="platform">TikTok</span>
           <span class="watch">watch clip</span>
-          <span class="views mono">491K views</span>
+          <span class="views mono">510K views</span>
+        </a>
+        <a class="clip" href="https://youtube.com/shorts/jWeyOnfQqFU?si=YDjcrRs791tufLmK" target="_blank" rel="noopener">
+          <span class="dot yt"></span>
+          <span class="platform">YouTube Shorts</span>
+          <span class="watch">watch clip</span>
+          <span class="views mono">367K views</span>
         </a>
         <a class="clip" href="https://www.tiktok.com/t/ZP83hLS16/" target="_blank" rel="noopener">
           <span class="dot tt"></span>
           <span class="platform">TikTok</span>
           <span class="watch">watch clip</span>
-          <span class="views mono">330K views</span>
+          <span class="views mono">338K views</span>
         </a>
         <a class="clip" href="https://www.tiktok.com/t/ZP83hdQX8/" target="_blank" rel="noopener">
           <span class="dot tt"></span>
           <span class="platform">TikTok</span>
           <span class="watch">watch clip</span>
-          <span class="views mono">202K views</span>
-        </a>
-        <a class="clip" href="https://youtube.com/shorts/RVGcnzlZGOA?si=2-szOuhWhqhoy8mk" target="_blank" rel="noopener">
-          <span class="dot yt"></span>
-          <span class="platform">YouTube Shorts</span>
-          <span class="watch">watch clip</span>
-          <span class="views mono">123K views</span>
+          <span class="views mono">206K views</span>
         </a>
       </div>
     </section>
@@ -587,6 +612,17 @@
             <div class="reel-tags"><span>On camera</span><span>Data graphics</span><span>AI-assisted</span></div>
           </figcaption>
         </figure>
+        <figure class="reel">
+          <a class="reel-link" href="https://www.tiktok.com/t/ZTaYQA8NV/" target="_blank" rel="noopener" aria-label="Watch on TikTok: the NBA player who only played on weekends">
+            <img src="videos/weekends-only-commentary.jpg" alt="Andrew Baker on camera above archival NBA footage" loading="lazy">
+            <span class="play mono">▶ Watch on TikTok</span>
+          </a>
+          <figcaption>
+            <span class="reel-title">On-camera commentary — the NBA player who only played on weekends</span>
+            <span class="reel-meta mono">Scripted, hosted &amp; edited</span>
+            <div class="reel-tags"><span>On camera</span><span>Storytelling</span><span>B-roll</span></div>
+          </figcaption>
+        </figure>
       </div>
     </section>
 
@@ -599,8 +635,8 @@
       <p class="lede">Editing and content-strategy work outside of HoopsCat — talking-head clips and ad creative for an e-commerce educator, basketball highlight clips for podcast networks, and growth support for independent creators.</p>
 
       <div class="client">
-        <div class="client-name">Sahla Cook <span class="mono" style="font-size:0.75rem;color:var(--text-muted);font-weight:400;">· Oct 2026</span></div>
-        <div class="role-only">E-commerce educator (beauty &amp; fashion) — turned ~2 hours of raw talking-head footage into 27 short-form clips with hooks, captions, and music, plus 3 ad creatives for her online course.</div>
+        <div class="client-name">Sahla Cook <span class="mono" style="font-size:0.75rem;color:var(--text-muted);font-weight:400;">· Oct 2026 – Present</span></div>
+        <div class="role-only">E-commerce educator (beauty &amp; fashion) — ongoing client, 65 videos delivered so far: 59 short-form clips and 6 ad creatives. The first project turned ~2 hours of raw talking-head footage into 27 clips with hooks, captions, and music, plus 3 ads for her online course.</div>
         <div class="reels single">
           <figure class="reel">
             <video controls playsinline preload="none" poster="videos/sahla-course-ad.jpg" src="videos/sahla-course-ad.mp4"></video>
@@ -633,8 +669,15 @@
       </div>
 
       <div class="client">
-        <div class="client-name">AllTheSmoke Productions</div>
-        <div class="role-only">Clip editor — basketball highlight sourcing &amp; editing.</div>
+        <div class="client-name">All The Smoke Productions <span class="mono" style="font-size:0.75rem;color:var(--text-muted);font-weight:400;">· Jan – Mar 2023</span></div>
+        <div class="role-only">Social media intern — found the strongest short-form moments in long-form podcast episodes, then edited clips for YouTube, TikTok, Instagram, and Facebook, including NBA All-Star Weekend coverage.</div>
+        <div class="clips">
+          <a class="clip" href="https://www.tiktok.com/@allthesmoke/video/7199724788175097130" target="_blank" rel="noopener">
+            <span class="dot tt"></span>
+            <span class="platform">TikTok</span>
+            <span class="watch">watch clip</span>
+            <span class="views mono">@allthesmoke</span>
+          </a></div>
       </div>
 
       <div class="client">
